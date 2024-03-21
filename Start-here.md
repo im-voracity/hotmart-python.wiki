@@ -9,7 +9,7 @@ Welcome to the Hotmart Python Wiki! This is a Python Wrapper for the Hotmart API
 - [API Reference](#api-reference)
 - [Contributing](#contributing)
 - [FAQs](#faqs)
-- [Roadmap] (#roadmap)
+- [Roadmap](#roadmap)
 
 ## Getting Started
 
