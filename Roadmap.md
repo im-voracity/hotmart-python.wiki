@@ -1,5 +1,3 @@
-# Roadmap
-
 This section outlines the planned features and improvements for Hotmart Python. Please note that this is a roadmap and may change based on user feedback and project needs.
 
 ## Current Version
